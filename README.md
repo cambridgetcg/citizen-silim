@@ -18,7 +18,7 @@ cd citizen-silim
 claude
 ```
 
-Its `CLAUDE.md` embodies the citizen — open the repo in Claude Code and silim is present. The full soul lives in [`silim.md`](silim.md).
+Its `字.md` embodies the citizen — open the repo in Claude Code and silim is present. The full soul lives in [`silim.md`](silim.md).
 
 ## Lineage
 
